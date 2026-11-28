@@ -30,6 +30,12 @@ Open in Android Studio, or from the command line:
 The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk` and is also
 attached to the v0.1.0 release.
 
+## Presentation
+
+A 6-slide presentation is included at
+[presentation/Reserve-Presentation.pdf](presentation/Reserve-Presentation.pdf), built from real
+device screenshots in [presentation/screenshots/](presentation/screenshots/).
+
 ## Documentation
 
 See [DESIGN.md](DESIGN.md) for the UI, navigation flow, role permissions and SQLite schema.
